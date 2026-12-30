@@ -1,0 +1,62 @@
+==========================================
+CVREDICT - GIT IGNORE
+==========================================
+Environment variables
+
+.env .env.* !.env.example
+
+Python cache
+
+pycache/ *.py[cod] *$py.class
+
+Python virtual environments
+
+venv/ .venv/ env/
+
+Python testing
+
+.pytest_cache/ .coverage htmlcov/
+
+Python build files
+
+build/ dist/ *.egg-info/
+
+Node.js dependencies
+
+node_modules/
+
+Frontend build output
+
+frontend/dist/ frontend/node_modules/.vite/
+
+IDE settings
+
+.vscode/ .idea/
+
+Operating system files
+
+.DS_Store Thumbs.db desktop.ini
+
+Log files
+
+*.log logs/
+
+Temporary files
+
+*.tmp *.bak *.old
+
+Local upload directories
+
+uploads/ temp/
+
+Generated application files
+
+*.local
+
+Local database files (not used by CVREDICT)
+
+*.db *.sqlite *.sqlite3
+
+==========================================
+END OF GIT IGNORE
+==========================================

@@ -1,0 +1,63 @@
+﻿================================================================================
+CVREDICT — KEYWORDS & SCREENING CONFIGURATION
+================================================================================
+
+Format Atribut (sesuai PRD):
+- keyword      : nama keyword atau frasa
+- category     : MUST_HAVE | GOOD_TO_HAVE | NEGATIVE
+- weight       : bobot numerik (float)
+- match_type   : EXACT | PARTIAL
+- is_mandatory : true | false
+- is_active    : true | false
+
+
+--------------------------------------------------------------------------------
+1. DAFTAR KEYWORD
+--------------------------------------------------------------------------------
+
+No | Keyword                    | Category     | Weight | Match   | Mandatory | Active
+---+----------------------------+--------------+--------+---------+-----------+-------
+ 1 | Python                     | MUST_HAVE    |   25.0 | EXACT   | true      | true
+ 2 | SQL                        | MUST_HAVE    |   25.0 | EXACT   | true      | true
+ 3 | React                      | MUST_HAVE    |   25.0 | EXACT   | true      | true
+ 4 | Minimum 2 years experience | MUST_HAVE    |   25.0 | PARTIAL | false     | true
+ 5 | Docker                     | GOOD_TO_HAVE |   30.0 | EXACT   | false     | true
+ 6 | Git                        | GOOD_TO_HAVE |   25.0 | EXACT   | false     | true
+ 7 | REST API                   | GOOD_TO_HAVE |   25.0 | EXACT   | false     | true
+ 8 | AWS                        | GOOD_TO_HAVE |   20.0 | EXACT   | false     | true
+ 9 | No relevant experience     | NEGATIVE     |   30.0 | PARTIAL | false     | true
+
+
+--------------------------------------------------------------------------------
+2. SCREENING CONFIGURATION
+--------------------------------------------------------------------------------
+
+passing_score         : 70.0
+consideration_score   : 40.0
+max_score             : 100.0
+min_must_have_matches : 2
+require_all_must_have : false
+
+
+--------------------------------------------------------------------------------
+3. PAYLOAD JSON UNTUK API BACKEND
+--------------------------------------------------------------------------------
+
+A. Contoh Request POST /api/keywords
+{
+  "keyword": "Python",
+  "category": "MUST_HAVE",
+  "weight": 25.0,
+  "match_type": "EXACT",
+  "is_mandatory": true,
+  "is_active": true
+}
+
+B. Contoh Request PUT /api/screening/config
+{
+  "passing_score": 70.0,
+  "consideration_score": 40.0,
+  "max_score": 100.0,
+  "min_must_have_matches": 2,
+  "require_all_must_have": false
+}

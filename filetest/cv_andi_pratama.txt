@@ -1,0 +1,21 @@
+CURRICULUM VITAE
+
+Nama: Andi Pratama
+Posisi Target: Full-Stack / Backend Software Engineer
+Pengalaman Kerja: Minimum 2 years experience di pengembangan aplikasi web.
+
+Ringkasan Profil:
+Software engineer berpengalaman dengan keahlian utama pada Python, SQL, dan React.
+Terbiasa bekerja menggunakan Git untuk version control dan Docker untuk containerization aplikasi.
+
+Keahlian Teknis:
+- Bahasa & Framework: Python, React
+- Basis Data: SQL
+- DevOps & Tools: Docker, Git
+
+Riwayat Pengalaman:
+1. Software Engineer - PT Nusantara Digital (2024 - 2026)
+   - Mengembangkan layanan backend berbasis Python dan API internal.
+   - Merancang query serta optimasi skema database menggunakan SQL.
+   - Membangun antarmuka pengguna interaktif dengan React.
+   - Mengelola deployment kontainer menggunakan Docker serta kolaborasi kode via Git.
